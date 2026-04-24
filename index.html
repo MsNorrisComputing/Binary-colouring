@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binary Colour By Numbers</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero panel">
+      <div class="hero-copy-block">
+        <p class="eyebrow">Digital Technologies Activity</p>
+        <h1>Binary Colour By Numbers</h1>
+        <p class="hero-copy">
+          Decode the binary clues, choose the matching colour, and reveal the pixel picture.
+          Each binary number points to one colour in the legend, so students practise binary
+          recognition while completing an online colour-by-numbers challenge.
+        </p>
+      </div>
+      <div class="hero-card">
+        <span class="meta-label">How it works</span>
+        <ol class="hero-steps">
+          <li>Pick a puzzle.</li>
+          <li>Match the binary code to a colour.</li>
+          <li>Click the squares to reveal the full image.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="panel controls-panel">
+      <div>
+        <label for="puzzle-select">Puzzle</label>
+        <select id="puzzle-select"></select>
+      </div>
+      <div>
+        <span class="meta-label">Selected colour</span>
+        <strong id="selected-colour-name">Choose a colour</strong>
+      </div>
+      <div>
+        <span class="meta-label">Progress</span>
+        <strong id="progress-text">0%</strong>
+      </div>
+      <div>
+        <span class="meta-label">Correct tiles</span>
+        <strong id="score-text">0 / 0</strong>
+      </div>
+    </section>
+
+    <section class="activity-layout">
+      <section class="panel board-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Puzzle Board</p>
+            <h2 id="puzzle-title">Loading puzzle...</h2>
+          </div>
+          <button id="reset-button" class="secondary-button" type="button">Reset board</button>
+        </div>
+        <p id="puzzle-description" class="panel-copy"></p>
+        <div id="board" class="board" aria-label="Binary colour by numbers board"></div>
+      </section>
+
+      <aside class="side-stack">
+        <section class="panel legend-panel">
+          <div class="panel-heading compact-heading">
+            <div>
+              <p class="eyebrow">Binary Legend</p>
+              <h2>Choose a colour</h2>
+            </div>
+          </div>
+          <div id="palette" class="palette"></div>
+        </section>
+
+        <section class="panel info-panel">
+          <div class="panel-heading compact-heading">
+            <div>
+              <p class="eyebrow">Teacher Notes</p>
+              <h2>Why this works</h2>
+            </div>
+          </div>
+          <ul class="tips-list">
+            <li>Binary clues are shown with leading zeroes so place value is easy to spot.</li>
+            <li>Wrong guesses do not lock a tile, so students can self-correct safely.</li>
+            <li>Each puzzle uses a small colour set to keep the cognitive load manageable.</li>
+          </ul>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
